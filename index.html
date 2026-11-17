@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Findy — Zero Brokerage Student PG & Room Finder</title>
+  <meta name="description" content="Findy connects college students with verified PGs, hostels, rooms, and flats across Maharashtra with 0% brokerage. Direct landlord contact, transparent pricing, and instant visit scheduling.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glow Effects -->
+  <div class="bg-glow-orb-1" aria-hidden="true"></div>
+  <div class="bg-glow-orb-2" aria-hidden="true"></div>
+
+  <!-- Mobile Drawer Backdrop Overlay -->
+  <div class="mobile-drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Accessible Slide-Out Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Navigation Menu" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="nav-brand">
+        <img src="logo.png" alt="Findy Logo" class="brand-icon" width="36" height="36">
+        <span class="brand-name">Findy</span>
+      </div>
+      <button class="drawer-close-btn" id="drawer-close-btn" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="drawer-nav-list">
+      <li><a href="#features" class="drawer-nav-link">✨ Core Features</a></li>
+      <li><a href="#why-findy" class="drawer-nav-link">🎓 Why Findy for Students</a></li>
+      <li><a href="#showcase" class="drawer-nav-link">📱 App Visual Tour</a></li>
+      <li><a href="#landlord" class="drawer-nav-link">🏠 Property Owners &amp; Landlords</a></li>
+      <li><a href="#download" class="drawer-nav-link">📦 Release Specifications</a></li>
+      <li><a href="#install" class="drawer-nav-link">📥 How to Install APK</a></li>
+      <li><a href="#faq" class="drawer-nav-link">❓ Frequently Asked Questions</a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <a href="findy-release.apk" download="findy-release.apk" class="btn-primary" style="width: 100%;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download APK (v1.0.4)
+      </a>
+      <div style="font-size: 12px; color: var(--text-muted); text-align: center;">
+        Android 8.0+ • 21.0 MB • 100% Free
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <div class="navbar-wrapper">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#" class="nav-brand">
+        <img src="logo.png" alt="Findy Logo" class="brand-icon" width="36" height="36">
+        <span class="brand-name">Findy</span>
+        <span class="brand-badge">v1.0.4</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-menu">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#why-findy" class="nav-link">Why Findy</a></li>
+        <li><a href="#showcase" class="nav-link">App Tour</a></li>
+        <li><a href="#install" class="nav-link">How to Install</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <!-- Action Group -->
+      <div class="nav-actions">
+        <a href="findy-release.apk" download="findy-release.apk" class="btn-primary nav-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left: Hero Copy -->
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              <span>100% Zero Brokerage • Direct Landlord Connect</span>
+            </div>
+
+            <h1 class="hero-title">
+              Find Your Perfect
+              <span class="hero-title-highlight">Student Stay</span> in Maharashtra
+            </h1>
+
+            <p class="hero-subtitle">
+              The premier accommodation network built specifically for college students and interns. Discover verified PGs, hostels, single rooms, and shared flats near your campus with zero hidden charges.
+            </p>
+
+            <div class="hero-actions">
+              <a href="findy-release.apk" download="findy-release.apk" class="btn-primary download-cta-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Findy APK (v1.0.4)</span>
+              </a>
+              <a href="#features" class="btn-secondary">Explore Features</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <span class="hero-meta-icon" aria-hidden="true">✓</span>
+                <span>Android 8.0 to Android 15</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="hero-meta-icon" aria-hidden="true">✓</span>
+                <span>21 MB Universal APK</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="hero-meta-icon" aria-hidden="true">✓</span>
+                <span>No Ads • No Middlemen</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive 3D Phone Mockup -->
+          <div class="mockup-container">
+            <div class="phone-mockup-frame">
+              <div class="phone-dynamic-island" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img src="assets/screenshots/explore_screen.jpg" alt="Findy App Explore Screen displaying student PGs and verified room listings" loading="eager" fetchpriority="high">
+              </div>
+
+              <!-- Floating Micro-Interaction Badges -->
+              <div class="mockup-floating-badge-1" aria-hidden="true">
+                <div class="floating-icon floating-icon-green">🛡️</div>
+                <div>
+                  <div style="font-size: 13px; font-weight: 800; color: #0F0B1E;">0% Brokerage</div>
+                  <div style="font-size: 11px; color: #64748B;">Direct owner pricing</div>
+                </div>
+              </div>
+
+              <div class="mockup-floating-badge-2" aria-hidden="true">
+                <div class="floating-icon floating-icon-purple">📍</div>
+                <div>
+                  <div style="font-size: 13px; font-weight: 800; color: #0F0B1E;">7+ Hubs</div>
+                  <div style="font-size: 11px; color: #64748B;">Across Maharashtra</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Metrics Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">0%</div>
+            <div class="stat-label">Zero Brokerage &amp; Hidden Fees</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Aadhaar-Verified Landlords</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">7+</div>
+            <div class="stat-label">Maharashtra Student Cities</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">&lt; 24h</div>
+            <div class="stat-label">Average Visit Confirmation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engineered for Students</span>
+          <h2 class="section-title">Everything You Need to Find a Great Stay</h2>
+          <p class="section-description">
+            Say goodbye to predatory brokers, deceptive photos, and hidden charges. Findy offers a transparent and direct student housing discovery experience.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">🎓</div>
+            <h3 class="feature-title">Student-Centric Accommodations</h3>
+            <p class="feature-desc">
+              Tailored specifically for students, bachelor scholars, and exam aspirants. Discover accommodations categorised by single rooms, shared PGs, and flats with curfew and mess clarity.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">⚡</div>
+            <h3 class="feature-title">Smart Filters &amp; Campus Proximity</h3>
+            <p class="feature-desc">
+              Filter by monthly budget, gender preference (Boys, Girls, Co-ed), room sharing configuration, furnishing level, and essential amenities like Wi-Fi, RO water, and meals.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">📸</div>
+            <h3 class="feature-title">Authentic Room Photography</h3>
+            <p class="feature-desc">
+              Browse genuine, high-resolution photographs optimized via modern image pipelines. Inspect room dimensions, washroom sanitation, study desks, and natural lighting.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">🛡️</div>
+            <h3 class="feature-title">Verified Landlords (e-KYC)</h3>
+            <p class="feature-desc">
+              Every property owner undergoes offline paperless Aadhaar verification to prevent fraud, ghost listings, and unauthorized middleman markups.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">💬</div>
+            <h3 class="feature-title">Direct WhatsApp &amp; In-Person Visits</h3>
+            <p class="feature-desc">
+              Connect directly with verified house owners with one tap. Ask questions, schedule on-site physical room inspections, and get turn-by-turn directions via Google Maps.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper" aria-hidden="true">✨</div>
+            <h3 class="feature-title">Native Android Fluidity</h3>
+            <p class="feature-desc">
+              Engineered with Jetpack Compose and Material 3. Features a floating glass navigation pill, 60fps animations, Telegram-style instant launch, and offline caching.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual App Showcase Tour -->
+    <section id="showcase" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Visual Walkthrough</span>
+          <h2 class="section-title">Designed for Everyday Convenience</h2>
+          <p class="section-description">
+            Experience an app crafted with modern Android engineering, fluid micro-interactions, and student-focused ergonomics.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="showcase-card">
+            <img src="assets/screenshots/explore_screen.jpg" alt="Findy Explore Feed screenshot" class="showcase-img" loading="lazy">
+            <div class="showcase-info">
+              <h4 class="showcase-title">Explore Stays &amp; Smart Filters</h4>
+              <p class="showcase-desc">Categorized stays (PGs, Hostels, Single Rooms), quick filter pills, college banners, and fluid glass navigation.</p>
+            </div>
+          </div>
+
+          <div class="showcase-card">
+            <img src="assets/screenshots/detail_screen.jpg" alt="Findy Property Details screenshot" class="showcase-img" loading="lazy">
+            <div class="showcase-info">
+              <h4 class="showcase-title">Transparent Details &amp; Booking</h4>
+              <p class="showcase-desc">High-res room galleries, transparent rent &amp; deposit breakdown, Google Maps navigation, WhatsApp chat, and visit requests.</p>
+            </div>
+          </div>
+
+          <div class="showcase-card">
+            <img src="assets/screenshots/profile_screen.jpg" alt="Findy Profile and Landlord Portal screenshot" class="showcase-img" loading="lazy">
+            <div class="showcase-info">
+              <h4 class="showcase-title">Student &amp; Owner Hub</h4>
+              <p class="showcase-desc">Zero brokerage landlord listing flow, verified owner badge, seamless student/owner switching, and real-time alerts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Landlord / Property Owner Callout -->
+    <section id="landlord" class="features-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="feature-card" style="background: linear-gradient(135deg, rgba(124, 58, 237, 0.08) 0%, rgba(91, 52, 230, 0.03) 100%); border-color: rgba(124, 58, 237, 0.25); text-align: center; padding: clamp(24px, 4vw, 48px) clamp(16px, 3vw, 32px);">
+          <span class="section-tag" style="background: #FFFFFF;">Property Owners &amp; Landlords</span>
+          <h3 style="font-size: var(--font-h3); font-weight: 800; color: #0F0B1E; margin: 12px 0 10px;">Have a Room or PG to Rent to Students?</h3>
+          <p style="max-width: 620px; margin: 0 auto 24px; color: #475569; font-size: 15px; line-height: 1.6;">
+            List your student property on Findy in 5 straightforward steps. Upload room photos, define student curfew &amp; mess rules, set zero brokerage, and receive verified student tenant inquiries directly on your phone.
+          </p>
+          <a href="findy-release.apk" download="findy-release.apk" class="btn-primary" style="margin: 0 auto;">
+            Download App to List Property
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Release & Technical Specifications -->
+    <section id="download" class="download-section">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-info">
+            <span class="section-tag" style="margin-bottom: 12px;">Official Release</span>
+            <h3>Get the Latest Findy Android APK</h3>
+            <p>
+              Download the production-ready APK package directly to your phone. Experience lightning-fast room discovery with zero commissions and verified hosts.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
+              <a href="findy-release.apk" download="findy-release.apk" class="btn-primary download-cta-btn" style="flex: 1 1 200px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download findy-release.apk</span>
+              </a>
+            </div>
+            <div style="font-size: 12px; color: var(--text-muted);">
+              SHA-256 Verified • Standalone Universal Build • Safe Install
+            </div>
+          </div>
+
+          <!-- Specs Table with Touch-Friendly Container -->
+          <div class="specs-table-wrapper">
+            <table class="specs-table">
+              <tbody>
+                <tr>
+                  <td>Package</td>
+                  <td>com.findy.app</td>
+                </tr>
+                <tr>
+                  <td>Version</td>
+                  <td>v1.0.4 Release</td>
+                </tr>
+                <tr>
+                  <td>File Size</td>
+                  <td>21.0 MB (21,991,228 bytes)</td>
+                </tr>
+                <tr>
+                  <td>Minimum OS</td>
+                  <td>Android 8.0 (Oreo / API 26)</td>
+                </tr>
+                <tr>
+                  <td>Target OS</td>
+                  <td>Android 14 / 15 (API 34)</td>
+                </tr>
+                <tr>
+                  <td>Architecture</td>
+                  <td>Universal (arm64-v8a, armeabi-v7a, x86_64)</td>
+                </tr>
+                <tr>
+                  <td>SHA-256</td>
+                  <td style="font-size: 11px;">6D2BC3F4A2C4F2891643ACF12A26807C8812292C67AC979306F8C035251E1090</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation Walkthrough -->
+    <section id="install" class="install-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Quick Setup</span>
+          <h2 class="section-title">How to Install on Your Android Phone</h2>
+          <p class="section-description">
+            Installing the Findy APK directly on your device takes less than 60 seconds.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-badge">1</div>
+            <h4 class="step-title">Download APK</h4>
+            <p class="step-desc">Tap any download button on this page to save <code>findy-release.apk</code> to your device Downloads folder.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-badge">2</div>
+            <h4 class="step-title">Open the File</h4>
+            <p class="step-desc">Open your phone's notification bar or Files app and tap on the downloaded <code>findy-release.apk</code> file.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-badge">3</div>
+            <h4 class="step-title">Allow Installation</h4>
+            <p class="step-desc">If prompted by Android, toggle "Allow from this source" in your settings for Chrome or your file manager.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-badge">4</div>
+            <h4 class="step-title">Launch &amp; Find Stays</h4>
+            <p class="step-desc">Tap Install and launch Findy. Enter your phone number for instant OTP sign-in and start exploring verified rooms!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions (Accessible Details Accordion) -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">Everything you need to know about finding student stays with Findy.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>Is Findy really 100% free with zero brokerage?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Yes, absolutely! Findy was founded by students to eliminate middleman fees. Students pay exactly the rental and deposit amount agreed with the owner. We charge ₹0 commission to students.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How are property owners and landlords verified?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              All property hosts undergo paperless offline Aadhaar verification via digitally signed UIDAI XML. Only verified property owners are authorized to publish listings and interact with students.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Can I schedule an in-person room visit before paying?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Yes, in fact we mandate it! We advise all students never to transfer deposit money before visiting the room in person. Findy provides a one-click "Request Visit" tool and direct WhatsApp link to fix a suitable timing with the owner.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Which cities in Maharashtra are currently covered?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Findy currently covers key student hubs across Maharashtra including Pune, Mumbai, Nashik, Shirpur, Chhatrapati Sambhajinagar, Jalgaon, and Dhule, with ongoing expansion to other college towns.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Is this APK safe to install on my Android device?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Absolutely. The APK is compiled directly from the official Findy source code, signed with a release keystore, and requests minimal permissions (only Internet and optional location for campus distance).
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Findy</div>
+          <p class="footer-desc">
+            Empowering college students across Maharashtra to find verified, safe, and comfortable student accommodations with 0% brokerage.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#features" class="footer-link">Core Features</a></li>
+            <li><a href="#showcase" class="footer-link">App Tour</a></li>
+            <li><a href="#download" class="footer-link">Download APK</a></li>
+            <li><a href="#install" class="footer-link">Installation Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Student Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="#download" class="footer-link">Pune PGs &amp; Hostels</a></li>
+            <li><a href="#download" class="footer-link">Shirpur Campus Stays</a></li>
+            <li><a href="#download" class="footer-link">Nashik Student Rooms</a></li>
+            <li><a href="#download" class="footer-link">Sambhajinagar Flats</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Legal &amp; Support</h4>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-link">Terms of Service</a></li>
+            <li><a href="delete-account.html" class="footer-link">Delete Account</a></li>
+            <li><a href="mailto:support@findy.app" class="footer-link">Contact Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Findy Technologies Inc. All rights reserved.</div>
+        <div>Built for college students across Maharashtra</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Interaction Script -->
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const drawer = document.getElementById('mobile-drawer');
+      const backdrop = document.getElementById('drawer-backdrop');
+      const drawerLinks = document.querySelectorAll('.drawer-nav-link');
+
+      function openDrawer() {
+        drawer.classList.add('active');
+        backdrop.classList.add('active');
+        toggleBtn.setAttribute('aria-expanded', 'true');
+        drawer.setAttribute('aria-hidden', 'false');
+        backdrop.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove('active');
+        backdrop.classList.remove('active');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        drawer.setAttribute('aria-hidden', 'true');
+        backdrop.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener('click', openDrawer);
+      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (backdrop) backdrop.addEventListener('click', closeDrawer);
+
+      // Close on escape key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && drawer.classList.contains('active')) {
+          closeDrawer();
+        }
+      });
+
+      // Close upon clicking any drawer link
+      drawerLinks.forEach(function(link) {
+        link.addEventListener('click', closeDrawer);
+      });
+    })();
+  </script>
+
+</body>
+</html>
