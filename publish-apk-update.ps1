@@ -74,6 +74,8 @@ function Update-IndexHtmlFile {
     if (-not (Test-Path $Path)) { return }
     $html = [System.IO.File]::ReadAllText($Path, [System.Text.Encoding]::UTF8)
     $html = [regex]::Replace($html, 'Download Findy APK \(v[^)]+\)', "Download Findy APK (v$versionName)")
+    $html = [regex]::Replace($html, 'Download APK \(v[^)]+\)', "Download APK (v$versionName)")
+    $html = [regex]::Replace($html, '(<span class="brand-badge">)v[^<]+(</span>)', "`${1}v$versionName`${2}")
     $html = [regex]::Replace($html, '\d+(\.\d+)? MB Universal APK', "$sizeMb MB Universal APK")
     $html = [regex]::Replace($html, '<td>v[^<]+ Release</td>', "<td>v$versionName Release</td>")
     $html = [regex]::Replace($html, '<td>\d+(\.\d+)? MB \([0-9,]+ bytes\)</td>', "<td>$sizeMb MB ($sizeBytesFormatted bytes)</td>")
