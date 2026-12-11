@@ -13,7 +13,8 @@ if (-not (Test-Path $ApkPath)) {
 $repoRoot = Split-Path -Parent $ApkPath
 $siteMirrors = @(
     "C:\D Drive\findy\Findy",
-    "C:\D Drive\findy\firebase\hosting\public"
+    "C:\D Drive\findy\firebase\hosting\public",
+    "C:\D Drive\VPSCLOUD\FindyApp"
 )
 
 # Wait briefly if the file is still being copied
@@ -76,7 +77,8 @@ function Update-IndexHtmlFile {
     $html = [regex]::Replace($html, 'Download Findy APK \(v[^)]+\)', "Download Findy APK (v$versionName)")
     $html = [regex]::Replace($html, 'Download APK \(v[^)]+\)', "Download APK (v$versionName)")
     $html = [regex]::Replace($html, '(<span class="brand-badge">)v[^<]+(</span>)', "`${1}v$versionName`${2}")
-    $html = [regex]::Replace($html, '\d+(\.\d+)? MB Universal APK', "$sizeMb MB Universal APK")
+    $html = [regex]::Replace($html, 'Android 8\.0\+ • \d+(?:\.\d+)? MB • 100% Free', "Android 8.0+ • $sizeMb MB • 100% Free")
+    $html = [regex]::Replace($html, '\d+(?:\.\d+)? MB Universal APK', "$sizeMb MB Universal APK")
     $html = [regex]::Replace($html, '<td>v[^<]+ Release</td>', "<td>v$versionName Release</td>")
     $html = [regex]::Replace($html, '<td>\d+(\.\d+)? MB \([0-9,]+ bytes\)</td>', "<td>$sizeMb MB ($sizeBytesFormatted bytes)</td>")
     $html = [regex]::Replace($html, '(<td[^>]*>)[A-Fa-f0-9]{64}(</td>)', "`${1}$sha256`${2}")
@@ -104,9 +106,11 @@ if (-not $NoPush) {
         $pending = git status --porcelain findy-release.apk version.json index.html
         if ($pending) {
             git commit -m "Release v$versionName (build $versionCode)"
+            if ($LASTEXITCODE -ne 0) { throw "git commit failed" }
             $branch = (git rev-parse --abbrev-ref HEAD).Trim()
             if (-not $branch) { $branch = "main" }
             git push origin $branch
+            if ($LASTEXITCODE -ne 0) { throw "git push to origin/$branch failed" }
             Write-Host "Pushed updated release to origin/$branch (https://findy.202krishnapatil.workers.dev/)."
         } else {
             Write-Host "No git changes to push in $repoRoot."
