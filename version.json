@@ -1,10 +1,10 @@
 {
     "versionCode":  8,
     "versionName":  "1.0.7",
-    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk",
+    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.7\u0026b=8",
     "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
     "sha256":  "30AAC9432EAFAE44754EA6E5ED332AFCE8D32E2C40B80F41BB1610148A6DEE62",
     "sizeBytes":  22170752,
-    "updatedAtEpochMs":  1797003662534,
+    "updatedAtEpochMs":  1797004628593,
     "releaseNotes":  "Fixed image upload bitmap decode error, synced listing WhatsApp numbers to mobile numbers, improved update popup readability, and preserved listing drafts."
 }

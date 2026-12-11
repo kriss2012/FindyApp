@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$ApkPath = "C:\FindyApp\findy-release.apk",
     [string]$ReleaseNotes = "Updated Findy release with same/different WhatsApp numbers, persistent listing drafts, upright EXIF photo normalization, accurate filters, and auto-update alerts.",
     [switch]$NoPush
@@ -58,7 +58,7 @@ $epochMs = [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()
 $manifest = [ordered]@{
     versionCode = $versionCode
     versionName = $versionName
-    apkUrl = "https://findy.202krishnapatil.workers.dev/findy-release.apk"
+    apkUrl = "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=$versionName&b=$versionCode"
     updatePageUrl = "https://findy.202krishnapatil.workers.dev/"
     sha256 = $sha256
     sizeBytes = $sizeBytes
@@ -74,6 +74,7 @@ function Update-IndexHtmlFile {
     param([string]$Path)
     if (-not (Test-Path $Path)) { return }
     $html = [System.IO.File]::ReadAllText($Path, [System.Text.Encoding]::UTF8)
+    $html = [regex]::Replace($html, 'href="findy-release\.apk[^"]*"\s+download="[^"]*"', "href=`"findy-release.apk?v=$versionName&b=$versionCode`" download=`"findy-v$versionName.apk`"")
     $html = [regex]::Replace($html, 'Download Findy APK \(v[^)]+\)', "Download Findy APK (v$versionName)")
     $html = [regex]::Replace($html, 'Download APK \(v[^)]+\)', "Download APK (v$versionName)")
     $html = [regex]::Replace($html, '(<span class="brand-badge">)v[^<]+(</span>)', "`${1}v$versionName`${2}")
