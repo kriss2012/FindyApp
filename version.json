@@ -1,10 +1,10 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.0.7",
-    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.7\u0026b=8",
+    "versionCode":  9,
+    "versionName":  "1.0.8",
+    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.8\u0026b=9",
     "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
-    "sha256":  "30AAC9432EAFAE44754EA6E5ED332AFCE8D32E2C40B80F41BB1610148A6DEE62",
-    "sizeBytes":  22170752,
-    "updatedAtEpochMs":  1797004628593,
-    "releaseNotes":  "Fixed image upload bitmap decode error, synced listing WhatsApp numbers to mobile numbers, improved update popup readability, and preserved listing drafts."
+    "sha256":  "1143D5CBB91094F2B218D54B3120714D0AAB68642C5DDCFB230FB9C9C0D81ADC",
+    "sizeBytes":  22169629,
+    "updatedAtEpochMs":  1797005619757,
+    "releaseNotes":  "Fixed deleted listings lingering in local cache across creator and landlord dashboards, keeping explore and dashboard lists strictly synced with Firestore."
 }
