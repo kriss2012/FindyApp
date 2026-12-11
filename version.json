@@ -1,10 +1,10 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.0.8",
-    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.8\u0026b=9",
+    "versionCode":  10,
+    "versionName":  "1.0.9",
+    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.9\u0026b=10",
     "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
-    "sha256":  "1143D5CBB91094F2B218D54B3120714D0AAB68642C5DDCFB230FB9C9C0D81ADC",
-    "sizeBytes":  22169629,
-    "updatedAtEpochMs":  1797005619757,
-    "releaseNotes":  "Fixed deleted listings lingering in local cache across creator and landlord dashboards, keeping explore and dashboard lists strictly synced with Firestore."
+    "sha256":  "A8BBCBBB87E7CEE156E40A3F1BFE6C580902F352B2CE8DE09F68233E732F8939",
+    "sizeBytes":  22170386,
+    "updatedAtEpochMs":  1797008127623,
+    "releaseNotes":  "Fixed Firestore security-rule pagination (status=active, limit=20) so all live properties load properly while still removing deleted listings."
 }
