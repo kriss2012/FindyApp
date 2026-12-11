@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$ApkPath = "C:\FindyApp\findy-release.apk",
     [string]$ReleaseNotes = "Updated Findy release with same/different WhatsApp numbers, persistent listing drafts, upright EXIF photo normalization, accurate filters, and auto-update alerts.",
     [switch]$NoPush
