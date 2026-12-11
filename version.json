@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://findy.202krishnapatil.workers.dev/findy-release.apk",
-  "updatePageUrl": "https://findy.202krishnapatil.workers.dev/",
-  "sha256": "331346F13E4701EC914B3112068BA29CF6449D66441BA64BF1F65A2041BB7CEF",
-  "sizeBytes": 22167507,
-  "updatedAtEpochMs": 1796981817209,
-  "releaseNotes": "Updated Findy release with same/different WhatsApp numbers, persistent listing drafts, upright EXIF photo normalization, accurate filters, and auto-update alerts."
+    "versionCode":  7,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk",
+    "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
+    "sha256":  "8E9AE7E8D57BD0FDDC1B1F3299E00996600F68B7FC4DD41231274A603E32FAD2",
+    "sizeBytes":  22168534,
+    "updatedAtEpochMs":  1797003185362,
+    "releaseNotes":  "Fixed image upload bitmap decoding error on gallery and camera photos, preserved upright orientation, kept same/different WhatsApp numbers, and improved listing drafts and filters."
 }
