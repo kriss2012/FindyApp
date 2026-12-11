@@ -3,8 +3,8 @@
     "versionName":  "1.0.5",
     "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk",
     "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
-    "sha256":  "4935C7F1B958AB2FA11FE0FC7A60D0FF122B0D5D4976923D29AEACFC90E89356",
-    "sizeBytes":  22166933,
-    "updatedAtEpochMs":  1796981611370,
+    "sha256":  "331346F13E4701EC914B3112068BA29CF6449D66441BA64BF1F65A2041BB7CEF",
+    "sizeBytes":  22167507,
+    "updatedAtEpochMs":  1796981817209,
     "releaseNotes":  "Updated Findy release with same/different WhatsApp numbers, persistent listing drafts, upright EXIF photo normalization, accurate filters, and auto-update alerts."
 }
