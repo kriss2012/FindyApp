@@ -38,6 +38,7 @@ Whether you're a student searching for a PG, a tenant looking for a rental room,
 | Explore accommodation details | Manage property listings |
 | Find suitable housing | Connect with potential tenants |
 
+
 </div>
 
 ## ✨ Features
