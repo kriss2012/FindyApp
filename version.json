@@ -1,10 +1,10 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.0.10",
-    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.10\u0026b=11",
+    "versionCode":  12,
+    "versionName":  "1.0.11",
+    "apkUrl":  "https://findy.202krishnapatil.workers.dev/findy-release.apk?v=1.0.11\u0026b=12",
     "updatePageUrl":  "https://findy.202krishnapatil.workers.dev/",
-    "sha256":  "29D3D23429D27B69C21D6F9565FD99CDB3CDAA154FB4AF801988E16E0AD1FF79",
-    "sizeBytes":  17352667,
-    "updatedAtEpochMs":  1797231934310,
-    "releaseNotes":  "v1.0.10: Kirigen Tech branding/watermark/About/Policies, Boys/Girls/Family Room sections, Login-first property gate, Complaint \u0026 Support Ticket System, Request Visit \u0026 Server Connection removed."
+    "sha256":  "A52D54213E54FE304A1C1219A45D354AEBBC8498A024A053472E6C8ADD7903E4",
+    "sizeBytes":  17374989,
+    "updatedAtEpochMs":  1797330137231,
+    "releaseNotes":  "v1.0.11: Official ticket.findy@gmail.com support integration (Nodemailer + Contact/Complaint screen), first-launch registration with student Skip onboarding, encrypted Keystore token storage, and guest owner-action gating."
 }
